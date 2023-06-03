@@ -1,3 +1,16 @@
+<h1>World-Explorer</h1>
+<br>
+<p>En World-Explorer pensamos en una forma de ayudar a mejorar la experiencia de los viajeros o visitantes, al darles una serie de puntos interesantes
+    en una ciudad, de una forma divertida y que genere en los usuarios, el deseo de seguir explorarndo. A traves de recomendoaciones, descripciones 
+e incluso recompensas, prendemos que los visitantes puedad tener un motivo para vistar y conocer los puntos de una ciada que le pueda interesar</p>
+<br>
+
+<h2>¿Que cosas hacen interesante a World-Explorer?</h2>
+<p>El equpo de World-Explorer, pensó en varias formas de mejorar la calidad de la visita de un viajer, entre estas ideas estan</p>
+<ul>
+    <li>Recompensas por visitar un lugar</li>
+    <li>recomendaciones de otros usuarios acerca de los lugares</li>
+    <li>La capacidad de agregar lugares que no se encontrarian en una visita tradicional</li>
 </ul><br>
 
 <h1>Actualizaciones</h1>
